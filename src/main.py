@@ -1,16 +1,4 @@
-import yfinance as yf
-import pandas as pd
-from analytics import prof_calc
-from data_loader import stock_price
-from data_loader import load_data
-
-#def run_all():
-
-#current_position, buy_position = load_data('config/positions.csv')
-
-#profit, percentage_profit = prof_calc(current_position, buy_position)
-
-
-#if __name__ == "__main__":
-#    run_all()
-
+"""
+Entry helpers – not used directly when running via Streamlit.
+Run the app with:  streamlit run App.py
+"""

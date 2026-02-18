@@ -1,6 +1,4 @@
 pandas
 yfinance
-matplotlib
-streamlit==1.32.0
-altair==4.2.2
-
+plotly
+streamlit>=1.32.0
